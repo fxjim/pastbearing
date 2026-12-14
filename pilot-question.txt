@@ -1,0 +1,49 @@
+PastBearing
+A riverbank question for a historical baseline
+
+Project lead: James Holman
+Demonstration: https://fxjim.github.io/pastbearing/
+
+1. What decision could a restoration analyst make differently?
+   Use one observable feature on one bank in one date window.
+   Example: Was woody growth rooted directly upstream of a public landing?
+
+   Decision:
+   Public reach or landmark:
+   Bank and feature:
+   Earliest and latest acceptable exposure dates:
+
+2. What do ordinary sources already establish?
+   Identify a dated map, aerial or survey, its exact sheet or frame and
+   what remains uncertain. Record this answer before looking at the photo.
+
+   Source and locator:
+   Baseline answer:
+   What observation would change that answer?
+
+3. What would allow an image to answer the question?
+   Record the catalog ID, rights advisory and earliest and latest possible
+   exposure. Identify two fixed clues to the same frontage. Distinguish
+   publication or copyright date from the date the camera recorded it.
+
+   Image, credit and rights:
+   Exposure evidence:
+   Fixed clues:
+
+4. How could a second team check the reading?
+   Reserve a separately made observation from the same time and frontage.
+   Keep the independent record out of the preliminary image reading.
+   Terrain may test stable rock geometry if the dates and scale allow.
+
+   Independent source and locator:
+   Plausible wrong bank, change or date:
+   Feature visible / obscured / unresolved:
+
+5. What should enter the reach history?
+   Attach a marked image, sources, exposure bounds and the check result.
+   Record the ordinary answer alongside the answer with the photograph.
+   Keep an unresolved case in the count. Keep sensitive locations private.
+
+   Final decision and what would falsify it:
+   Reviewer disagreement or limits:
+   Time and cost of source search and review:

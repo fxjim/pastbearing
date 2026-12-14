@@ -1,0 +1,465 @@
+{
+  "observations": {
+    "frame": [
+      600,
+      444
+    ],
+    "neighborhoodRule": "Round up the larger of the two worst held-out errors, then add a 2 px picking allowance. Apply the resulting radius in both frames. This is an empirical image-plane sensitivity check, not a statistical interval or a near-bank ground error bound.",
+    "labels": {
+      "W": "Recognizable woody crown",
+      "O": "Other surface",
+      "?": "Unresolved"
+    },
+    "target": [
+      {
+        "id": "T1",
+        "xy": [
+          210,
+          350
+        ],
+        "early": "?",
+        "identity": "?",
+        "registered": "?",
+        "earlyReason": "Texture could be low shrubs or shaded rock.",
+        "lateReason": "Slab beside a diffuse crown edge."
+      },
+      {
+        "id": "T2",
+        "xy": [
+          240,
+          350
+        ],
+        "early": "?",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Scrub and broken rock overlap in shadow.",
+        "lateReason": "Inside the broad, textured crown."
+      },
+      {
+        "id": "T3",
+        "xy": [
+          270,
+          350
+        ],
+        "early": "?",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Dark broken texture makes the crown edge uncertain.",
+        "lateReason": "Continuous woody crown in the wider view."
+      },
+      {
+        "id": "T4",
+        "xy": [
+          300,
+          350
+        ],
+        "early": "O",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Angular slabs and their shadows.",
+        "lateReason": "Continuous woody crown in the wider view."
+      },
+      {
+        "id": "T5",
+        "xy": [
+          330,
+          350
+        ],
+        "early": "O",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Rock and open water.",
+        "lateReason": "Continuous woody crown in the wider view."
+      },
+      {
+        "id": "T6",
+        "xy": [
+          360,
+          350
+        ],
+        "early": "O",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Open water above the rock edge.",
+        "lateReason": "Inside foliage continuous with branching growth."
+      },
+      {
+        "id": "T7",
+        "xy": [
+          390,
+          350
+        ],
+        "early": "O",
+        "identity": "W",
+        "registered": "W",
+        "earlyReason": "Water beside a rock outcrop.",
+        "lateReason": "Inside the dark crown by the water."
+      },
+      {
+        "id": "T8",
+        "xy": [
+          420,
+          350
+        ],
+        "early": "O",
+        "identity": "?",
+        "registered": "?",
+        "earlyReason": "Open water.",
+        "lateReason": "Outer crown overlaps small openings onto water."
+      },
+      {
+        "id": "T9",
+        "xy": [
+          450,
+          350
+        ],
+        "early": "O",
+        "identity": "?",
+        "registered": "?",
+        "earlyReason": "Open water.",
+        "lateReason": "Foliage and water meet within the placement neighborhood."
+      },
+      {
+        "id": "T10",
+        "xy": [
+          480,
+          350
+        ],
+        "early": "O",
+        "identity": "O",
+        "registered": "O",
+        "earlyReason": "Open water.",
+        "lateReason": "Open water beyond the crown."
+      }
+    ],
+    "control": [
+      {
+        "id": "C1",
+        "xy": [
+          475,
+          120
+        ],
+        "early": "O",
+        "identity": "O",
+        "registered": "O",
+        "earlyReason": "Exposed cliff face.",
+        "lateReason": "Exposed cliff face remains visible."
+      },
+      {
+        "id": "C2",
+        "xy": [
+          490,
+          130
+        ],
+        "early": "O",
+        "identity": "O",
+        "registered": "O",
+        "earlyReason": "Exposed cliff face.",
+        "lateReason": "Exposed cliff face remains visible."
+      },
+      {
+        "id": "C3",
+        "xy": [
+          520,
+          140
+        ],
+        "early": "O",
+        "identity": "O",
+        "registered": "O",
+        "earlyReason": "Exposed cliff face.",
+        "lateReason": "Exposed cliff face remains visible."
+      },
+      {
+        "id": "C4",
+        "xy": [
+          550,
+          125
+        ],
+        "early": "O",
+        "identity": "O",
+        "registered": "O",
+        "earlyReason": "Exposed cliff face.",
+        "lateReason": "Exposed cliff face remains visible."
+      }
+    ]
+  },
+  "results": {
+    "fitCount": 5,
+    "holdCount": 6,
+    "transform": [
+      1.0081803,
+      -0.0035612,
+      -0.2245035,
+      -0.1133329
+    ],
+    "errors": [
+      {
+        "id": "H1",
+        "identity": 2.0,
+        "registered": 0.4793081,
+        "predicted": [
+          173.5243932,
+          96.0594511
+        ]
+      },
+      {
+        "id": "H2",
+        "identity": 4.1231056,
+        "registered": 1.9622041,
+        "predicted": [
+          262.3368555,
+          121.958753
+        ]
+      },
+      {
+        "id": "H3",
+        "identity": 3.1622777,
+        "registered": 2.0199342,
+        "predicted": [
+          448.7789955,
+          101.1363208
+        ]
+      },
+      {
+        "id": "H4",
+        "identity": 6.0827625,
+        "registered": 1.8782744,
+        "predicted": [
+          473.3100783,
+          195.8198043
+        ]
+      },
+      {
+        "id": "H5",
+        "identity": 3.1622777,
+        "registered": 1.9798199,
+        "predicted": [
+          589.9598563,
+          110.7195539
+        ]
+      },
+      {
+        "id": "H6",
+        "identity": 5.6568542,
+        "registered": 6.9576192,
+        "predicted": [
+          102.1180882,
+          145.7131346
+        ]
+      }
+    ],
+    "metrics": {
+      "identity": {
+        "median": 3.6426916,
+        "maximum": 6.0827625
+      },
+      "registered": {
+        "median": 1.971012,
+        "maximum": 6.9576192
+      }
+    },
+    "radiusPx": 9,
+    "samples": {
+      "target": {
+        "early": [
+          0,
+          3
+        ],
+        "identity": [
+          6,
+          9
+        ],
+        "registered": [
+          6,
+          9
+        ],
+        "difference": [
+          3,
+          9
+        ]
+      },
+      "control": {
+        "early": [
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0
+        ],
+        "registered": [
+          0,
+          0
+        ],
+        "difference": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "landmarks": [
+    {
+      "id": "F1",
+      "role": "fit",
+      "label": "left rim ledge",
+      "early": [
+        113,
+        37
+      ],
+      "late": [
+        114,
+        37
+      ],
+      "matchScore": 0.807
+    },
+    {
+      "id": "F2",
+      "role": "fit",
+      "label": "right rim upper step",
+      "early": [
+        528,
+        50
+      ],
+      "late": [
+        530,
+        50
+      ],
+      "matchScore": 0.853
+    },
+    {
+      "id": "F3",
+      "role": "fit",
+      "label": "distant notch bottom",
+      "early": [
+        401,
+        170
+      ],
+      "late": [
+        407,
+        171
+      ],
+      "matchScore": 0.811
+    },
+    {
+      "id": "F4",
+      "role": "fit",
+      "label": "right wall diagonal seam",
+      "early": [
+        540,
+        185
+      ],
+      "late": [
+        546,
+        183
+      ],
+      "matchScore": 0.837
+    },
+    {
+      "id": "F5",
+      "role": "fit",
+      "label": "left wall rock edge",
+      "early": [
+        139,
+        132
+      ],
+      "late": [
+        139,
+        131
+      ],
+      "matchScore": 0.648
+    },
+    {
+      "id": "H1",
+      "role": "hold",
+      "label": "left rim lower shoulder",
+      "early": [
+        172,
+        96
+      ],
+      "late": [
+        174,
+        96
+      ],
+      "matchScore": 0.832
+    },
+    {
+      "id": "H2",
+      "role": "hold",
+      "label": "distant ridge rise",
+      "early": [
+        260,
+        122
+      ],
+      "late": [
+        264,
+        123
+      ],
+      "matchScore": 0.882
+    },
+    {
+      "id": "H3",
+      "role": "hold",
+      "label": "right rim lower step",
+      "early": [
+        445,
+        102
+      ],
+      "late": [
+        448,
+        103
+      ],
+      "matchScore": 0.832
+    },
+    {
+      "id": "H4",
+      "role": "hold",
+      "label": "right wall near talus contact",
+      "early": [
+        469,
+        196
+      ],
+      "late": [
+        475,
+        195
+      ],
+      "matchScore": 0.352
+    },
+    {
+      "id": "H5",
+      "role": "hold",
+      "label": "far right exposed rock band",
+      "early": [
+        585,
+        112
+      ],
+      "late": [
+        588,
+        111
+      ],
+      "matchScore": 0.69
+    },
+    {
+      "id": "H6",
+      "role": "hold",
+      "label": "left outcrop face",
+      "early": [
+        101,
+        145
+      ],
+      "late": [
+        97,
+        141
+      ],
+      "matchScore": 0.4
+    }
+  ],
+  "sources": {
+    "1889": "https://www.usgs.gov/media/images/historic-photograph-taken-1889-franklin-nims-during-stanton-expedition-just-downstream",
+    "1992": "https://www.usgs.gov/media/images/repeat-photograph-taken-1992-colorado-river-below-glen-canyon-dam-a-match-1889-image",
+    "card": "https://cdn.loc.gov/service/pnp/ds/02400/02401v.jpg",
+    "atlas": "https://hdl.handle.net/2452/206053",
+    "guide": "https://archive.org/details/thisweekinboston00bost",
+    "terrain": "https://www.usgs.gov/faqs/what-digital-elevation-model-dem"
+  }
+}
