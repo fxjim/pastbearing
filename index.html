@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#193c34" />
     <meta
       name="description"
-      content="Explore a century of change in two Glen Canyon photographs, then test what a postcard can tell us about a riverbank. Public field studies by PastBearing."
+      content="Recover the history of a documented place from incidental photographs. Explore a river conservation pilot, a glacier repeat and a question about a historic building."
     />
-    <title>PastBearing — Environmental history in photographs</title>
+    <title>PastBearing — The history of places in photographs</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="style.css" />
     <script src="viewer.js" defer></script>
@@ -21,7 +21,7 @@
           ><span class="sight" aria-hidden="true"></span>PastBearing</a
         >
         <nav aria-label="Primary">
-          <a href="#auburndale">Auburndale</a><a href="#method">Method</a
+          <a href="#glacier">Glacier repeat</a><a href="#method">Method</a
           ><a class="deck" href="pastbearing.pdf" download>Pitch deck ↓</a>
         </nav>
       </div>
@@ -29,18 +29,26 @@
     <main id="top">
       <section class="hero wrap" aria-labelledby="title">
         <div class="intro">
-          <p class="eyebrow"><span class="line"></span> Glen Canyon, Arizona</p>
-          <h1 id="title">A century on the Colorado River</h1>
-          <p class="lead">
-            In 1889, a photographer surveyed a possible railroad route. In 1992,
-            another returned to the same view. Look along the near bank where
-            the water meets the rocks.
+          <p class="eyebrow">
+            <span class="line"></span> Historical photo evidence
           </p>
-          <a class="jump" href="#samples"
-            >Inspect the riverbank <span aria-hidden="true">↓</span></a
-          >
+          <h1 id="title">What used to be here?</h1>
+          <p class="lead">
+            A parade photo can catch a doorway. A boating postcard can catch a
+            stand of trees. PastBearing tests what incidental photographs can
+            establish about any documented place, from a city street to a
+            changing landscape.
+          </p>
+          <nav class="case-links" aria-label="Explore the examples">
+            <a href="#samples">River pilot</a
+            ><a href="#glacier">Glacier repeat</a
+            ><a href="#structures">Historic buildings</a>
+          </nav>
         </div>
         <figure class="herofig" id="compare">
+          <p class="figuretitle">
+            First conservation pilot <span>Glen Canyon, Arizona</span>
+          </p>
           <div class="photo" style="--cut: 53%">
             <img
               src="assets/canyon-1992.jpg"
@@ -82,14 +90,15 @@
           </figcaption>
           <p class="credit">
             23 Dec 1889 · Franklin A. Nims, National Archives &nbsp; / &nbsp; 29
-            Oct 1992 · Robert H. Webb, USGS. Both frames shown at the same size.
+            Oct 1992 · Robert H. Webb, USGS. Railroad survey and USGS repeat,
+            displayed at the same size.
           </p>
         </figure>
       </section>
       <section class="study" id="samples">
         <div class="wrap">
           <p class="eyebrow">
-            <span class="line"></span> Reading the photographs
+            <span class="line"></span> Glen Canyon · Tested conservation case
           </p>
           <h2>Where can you see a tree crown?</h2>
           <p class="sub">
@@ -187,7 +196,8 @@
       </section>
       <section id="auburndale" class="wrap aub">
         <p class="eyebrow">
-          <span class="line"></span> Auburndale, Massachusetts
+          <span class="line"></span> Auburndale, Massachusetts · Tested
+          conservation case
         </p>
         <h2>Which bank did the trees grow on?</h2>
         <p class="sub">
@@ -239,16 +249,117 @@
           </aside>
         </div>
       </section>
+      <section class="glacier" id="glacier" aria-labelledby="glacier-title">
+        <div class="wrap">
+          <p class="eyebrow">
+            <span class="line"></span> Published USGS repeat · Glacier National
+            Park, Montana
+          </p>
+          <h2 id="glacier-title">Where did the ice connect?</h2>
+          <p class="sub">
+            Start at the high shelf of ice on the right. In 1911 you can follow
+            ice down to the glacier below. In 2016 a rock face separates the
+            shelf from the basin, where water is visible. USGS identifies the
+            upper ice as the Salamander Glacier.
+          </p>
+          <div class="glacier-controls" hidden>
+            <fieldset>
+              <legend>Compare the glacier photographs</legend>
+              <button type="button" data-glacier="both" aria-pressed="true">
+                Both years
+              </button>
+              <button type="button" data-glacier="1911" aria-pressed="false">
+                Inspect 1911
+              </button>
+              <button type="button" data-glacier="2016" aria-pressed="false">
+                Inspect 2016
+              </button>
+            </fieldset>
+          </div>
+          <div id="ice-frames" class="ice-frames">
+            <figure data-ice="1911">
+              <img
+                width="1280"
+                height="880"
+                loading="lazy"
+                src="assets/grinnell-1911.jpg"
+                alt="Ice descends over a rock ledge to join the broad lower glacier in the 1911 black-and-white photograph."
+              />
+              <figcaption>
+                <strong>1911</strong> T. W. Stanton, USGS Photographic Library.
+                <a
+                  href="https://www.usgs.gov/media/images/grinnell-glacier-gnp-1911"
+                  >Original photograph ↗</a
+                >
+              </figcaption>
+            </figure>
+            <figure data-ice="2016">
+              <img
+                width="1280"
+                height="880"
+                loading="lazy"
+                src="assets/grinnell-2016.jpg"
+                alt="The 2016 color photograph shows the ice shelf above exposed cliff and a lake in the lower basin."
+              />
+              <figcaption>
+                <strong>2016</strong> Lisa McKeon, USGS.
+                <a
+                  href="https://www.usgs.gov/media/images/grinnell-glacier-gnp-2016-0"
+                  >Original photograph ↗</a
+                >
+              </figcaption>
+            </figure>
+          </div>
+          <p class="ice-note">
+            These public-domain views illustrate a comparison documented by
+            USGS. A photograph taken between them would need its own date,
+            viewpoint and independent check. Seasonal snow can obscure ice
+            edges. These two views alone leave the timing of separation and the
+            amount of ice loss open.
+            <a
+              href="https://www.usgs.gov/centers/norock/science/grinnell-glacier-1911-2016"
+              >Read the USGS interpretation ↗</a
+            >
+          </p>
+        </div>
+      </section>
+      <section class="wrap pilot" id="structures">
+        <div>
+          <p class="eyebrow">
+            <span class="line"></span> Historic buildings · Proposed use
+          </p>
+          <h2>Did the town hall have a covered entrance in 1920?</h2>
+        </div>
+        <div>
+          <p>
+            A preservation architect drafting a building history could start
+            with the floor plan. It locates the entrance. A dated parade
+            photograph looking past the crowd might also show a canopy above it.
+          </p>
+          <p>
+            Match the doorway and adjoining windows to the same facade. Reserve
+            a separately dated inspection photograph or a completion record that
+            identifies the installed canopy. A permit drawing alone records a
+            proposal.
+          </p>
+          <p>
+            If an awning hides the doorway, the year is uncertain, or the check
+            describes another entrance, record <strong>unknown</strong>. The
+            architect would receive a marked view and a source note explaining
+            exactly what can enter the building history.
+          </p>
+        </div>
+      </section>
       <section class="method" id="method">
         <div class="wrap methodgrid">
           <div>
             <p class="eyebrow"><span class="line"></span> The field</p>
-            <h2>Environmental history in incidental photographs</h2>
+            <h2>A dated claim someone else can check</h2>
             <p>
-              James Holman leads PastBearing. The project asks what can be
-              recovered from pictures made for other purposes. A river
-              restoration analyst could use a dated, independently checked
-              observation to fill a gap in a reach history.
+              James Holman leads PastBearing. A researcher starts with one
+              feature in a documented place, then asks whether a photograph made
+              for another purpose changes what the ordinary record establishes.
+              River restoration is the first conservation pilot.
             </p>
             <a class="jump light" href="pastbearing.pdf" download
               >Download the pitch deck <span aria-hidden="true">↓</span></a
@@ -258,9 +369,9 @@
             <div>
               <h3>Start with a decision</h3>
               <p>
-                Specify the bank, feature and date window. Record what maps and
-                surveys already establish. Reserve a separately made record
-                before interpreting the picture.
+                Specify the place, visible feature and date window. Record what
+                maps and surveys already establish. Reserve a separately made
+                record before interpreting the picture.
               </p>
             </div>
             <div>
@@ -278,8 +389,8 @@
                 The canyon is a known repeat. The postcard left the question
                 open. Field validation is still open. The next proof would be a
                 new incidental observation that another team can reproduce and a
-                restoration analyst can use. Keep every screened site in the
-                count.
+                practitioner can use in a real decision. Keep every screened
+                site in the count.
               </p>
             </div>
           </div>
@@ -288,19 +399,20 @@
       <section class="wrap pilot" id="pilot">
         <div>
           <p class="eyebrow"><span class="line"></span> Proposed pilot</p>
-          <h2>Bring one dated question about a riverbank.</h2>
+          <h2>Bring one dated question about a place.</h2>
         </div>
         <div>
           <p>
-            A restoration project manager could commission a one-reach evidence
-            appendix. It would include the credited image, exposure window,
-            marked features, independent check and a decision about what belongs
-            in the historical baseline.
+            What feature mattered, where, and by when? A restoration lead might
+            need a river-reach baseline. A preservation architect might need the
+            history of a doorway. Name the decision before looking for a
+            photograph.
           </p>
           <p>
-            Compare that decision with what maps and aerials already support. If
-            the picture adds no independently checkable fact, stop. Record the
-            review time either way.
+            The proposed evidence appendix pairs an annotated view with its
+            credit, exposure window, independent check and the answer from
+            ordinary records. If the picture adds no independently checkable
+            fact, stop. Record the review time either way.
           </p>
           <a class="jump" href="pilot-question.txt" download
             >Get the pilot worksheet ↓</a
@@ -360,8 +472,9 @@
               <a
                 href="https://www.usgs.gov/faqs/what-digital-elevation-model-dem"
                 >USGS on bare-earth elevation models ↗</a
-              ><br />Terrain is a proposed additional check. The two cases here
-              use photographs, rock landmarks and period documents.
+              ><br />Terrain is a proposed additional check. The two PastBearing
+              conservation cases use photographs, rock landmarks and period
+              documents.
             </p>
           </div>
         </div>

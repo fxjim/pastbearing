@@ -152,3 +152,19 @@ startInspector().catch(() => {
   byId("lateWhy").textContent =
     "Download the point readings under the alignment note.";
 });
+
+const glacierControls = document.querySelector(".glacier-controls");
+glacierControls.hidden = false;
+const iceFrames = document.getElementById("ice-frames");
+glacierControls.addEventListener("click", (event) => {
+  const button = event.target.closest("button[data-glacier]");
+  if (!button) return;
+  const year = button.dataset.glacier;
+  for (const frame of iceFrames.querySelectorAll("figure")) {
+    frame.hidden = year !== "both" && frame.dataset.ice !== year;
+  }
+  for (const choice of glacierControls.querySelectorAll("button")) {
+    choice.setAttribute("aria-pressed", String(choice === button));
+  }
+  iceFrames.classList.toggle("single", year !== "both");
+});
